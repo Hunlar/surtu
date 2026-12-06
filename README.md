@@ -2,7 +2,7 @@
   <img src="./resources/extras/logo_readme.jpg" alt="Sancak User Bot">
 </p>
 
-<h1 align="center"><b>Sancak User Bot</b></h1>
+<h1 align="center"><b>Saot</b></h1>
 
 <p align="center"><b>Kızıl Sancak Hack Team Lisanslı Ürünüdür.</b></p>
 

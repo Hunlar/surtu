@@ -19,9 +19,9 @@ autopic_2: "`{} 'İçin Sonuç bulunamadı"
 autopic_3: "Aramanızla ilgili bir Koleksiyon '{}' var!\n Autopic'i başlatıyorum!"
 
 #inline
-inline_1: "[Uʟᴛʀᴏɪᴅ Dᴇsᴛᴇᴋ](t.me/UltroidSupportChat)\n\n **Yᴀʀᴅɪᴍ Mᴇɴᴜ̈sᴜ̈{}.\n\n Pʟᴜɢɪɴs ~ {}**\n\n"
+inline_1: "[Sᴀɴᴄᴀᴋ Dᴇsᴛᴇᴋ](t.me/sancakmain)\n\n **Yᴀʀᴅɪᴍ Mᴇɴᴜ̈sᴜ̈{}.\n\n Pʟᴜɢɪɴs ~ {}**\n\n"
 inline_2: "[Uʟᴛʀᴏɪᴅ Dᴇsᴛᴇᴋ](t.me/UltroidSupportChat)\n\n **Yᴀʀᴅɪᴍ Mᴇɴᴜ̈sᴜ̈{}.\n\n Eᴋʟᴇɴᴛɪʟᴇʀ ~ {}**\n\n"
-inline_3: "[Uʟᴛʀᴏɪᴅ Sᴜᴘᴘᴏʀᴛ](t.me/UltroidSupportChat)\n\n **Yᴀʀᴅɪm Mᴇɴüsü {}.\n\n Ekʟᴇɴᴛɪʟᴇʀ ~ {}\n\n Gɪᴅɪɴ Vᴇ `ADDONS` Vᴀʀɪ Tʀᴜᴇ Dᴇğᴇʀɪ İʟᴇ Ekʟᴇyɪɴ**"
+inline_3: "[Sᴀɴᴄᴀᴋ Dᴇsᴛᴇᴋ](t.me/UltroidSupportChat)\n\n **Yᴀʀᴅɪm Mᴇɴüsü {}.\n\n Ekʟᴇɴᴛɪʟᴇʀ ~ {}\n\n Gɪᴅɪɴ Vᴇ `ADDONS` Vᴀʀɪ Tʀᴜᴇ Dᴇğᴇʀɪ İʟᴇ Ekʟᴇyɪɴ**"
 inline_4: "** Sancak User Bot\\n\\nAna Menü\\n\\nEklentiler ~ {}\\nEk Paketler ~ {}\\nToplam Komutlar ~ {}**\\n\\n© Kızıl Sancak Hack Team"
 inline_5: "**Mᴇɴü Kᴀᴘᴀᴛɪʟᴅɪ**"
 
@@ -43,7 +43,7 @@ afk_6: "Artık AFK'yım."
 
 #bot
 alive_1: "**Sancak User Bot**\n\n **{}**\n\n ┏━━━━━━━━━━━━━━━━━━━━━\n ┣ **Botun Sahibi** - `{}`\n ┣ **Ürün** - `Sancak User Bot`\n ┣ **Lisans** - `Kızıl Sancak Hack Team`\n ┣ **Sürüm** - `{}`\n ┣ **Çalışma Süresi** - `{}`\n ┣ **Python** - `{}`\n ┣ **Telethon** - `{}`\n ┣ **Branch** - `{}`\n ┗━━━━━━━━━━━━━━━━━━━━━"
-log: "**Heroku** Sancak User Bot günlükleri.\n[Buraya]({}) da yapıştırıldı!"
+log: "**Discord** Sancak User Bot günlükleri.\n[Buraya]({}) da yapıştırıldı!"
 ping: "**Pong !!** `{}ms`\n**Çalışma Süresi** - `{}`"
 usage: "**⚙️ Dyno Kullanımı ⚙️**:\n\n -> **{}** İçin Kullanılmış Dyno Süresi:\n •  `{}`**saat**  `{}`**dakika** **|**  [`{}`**%**]\n\n -> `Bu Ay İçin Kalan Dyno süresi`:\n •  `{}`**saat**  `{}`**dakika** **|**  [`{}`**%**]\n\n **Toplam Disk Alanı: {}\n\n** **Kullanılmış: {}  Bedava: {}\n\n** **📊Veri Kullanımı📊\n\nYükleme: {}\nİndirme: {}\n\n** **CPU: {}%\nRAM: {}%\nDISK: {}%**"
 shutdown: "Güle güle {}.\n`Kapatılıyor...`"

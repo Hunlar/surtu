@@ -46,19 +46,19 @@ async def _help(ult):
                 output = f"**Eklenti** - `{plug}`\n"
                 for i in HELP["Official"][plug]:
                     output += i
-                output += "\n© Sancak User Bot"
+                output += "\n© Kızıl Sancak Hack Team"
                 await ult.eor(output)
             elif HELP.get("Addons") and plug in HELP["Addons"]:
                 output = f"**Eklenti** - `{plug}`\n"
                 for i in HELP["Addons"][plug]:
                     output += i
-                output += "\n© Sancak User Bot"
+                output += "\n© Kızıl Sancak Hack Team"
                 await ult.eor(output)
             elif HELP.get("VCBot") and plug in HELP["VCBot"]:
                 output = f"**Eklenti** - `{plug}`\n"
                 for i in HELP["VCBot"][plug]:
                     output += i
-                output += "\n© Sancak User Bot"
+                output += "\n© Kızıl Sancak Hack Team"
                 await ult.eor(output)
             else:
                 try:
@@ -66,7 +66,7 @@ async def _help(ult):
                     for d in LIST[plug]:
                         x += HNDLR + d
                         x += "\n"
-                    x += "\n© Sancak User Bot"
+                    x += "\n© Kızıl Sancak Hack Team"
                     await ult.eor(x)
                 except BaseException:
                     file = None
@@ -101,7 +101,7 @@ async def _help(ult):
                     elif HELP.get("VCBot") and file in HELP["VCBot"]:
                         for i in HELP["VCBot"][file]:
                             output += i
-                    output += "\n© Sancak User Bot"
+                    output += "\n© Kızıl Sancak Hack Team"
                     await ult.eor(output)
         except BaseException as er:
             LOGS.exception(er)
@@ -122,15 +122,15 @@ async def _help(ult):
                     len(HELP["Official"]),
                     len(HELP["Addons"] if "Addons" in HELP else []),
                     cmd,
-                ),
+                ) + "\n\n© Kızıl Sancak Hack Team",
                 file=inline_pic(),
                 buttons=_main_help_menu,
             )
         except BotResponseTimeoutError:
             return await ult.eor(
-                get_string("help_2").format(HNDLR),
+                get_string("help_2").format(HNDLR) + "\n\n© Kızıl Sancak Hack Team",
             )
         except BotInlineDisabledError:
-            return await ult.eor(get_string("help_3"))
+            return await ult.eor(get_string("help_3") + "\n\n© Kızıl Sancak Hack Team")
         await results[0].click(chat.id, reply_to=ult.reply_to_msg_id, hide_via=True)
         await ult.delete()

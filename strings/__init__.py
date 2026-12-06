@@ -11,7 +11,7 @@ try:
 except ModuleNotFoundError:
     from pyUltroid.fns.tools import safe_load
 
-ULTConfig.lang = udB.get_key("language") or os.getenv("LANGUAGE", "en")
+ULTConfig.lang = "tr"  # Sancak User Bot: Türkçe sabit dil
 
 languages = {}
 PATH = "strings/strings/{}.yml"
@@ -32,6 +32,7 @@ def load(file):
         LOGS.exception(er)
 
 
+load(PATH.format("en"))  # Eksik Türkçe metinler için kaynak dil
 load(PATH.format(ULTConfig.lang))
 
 

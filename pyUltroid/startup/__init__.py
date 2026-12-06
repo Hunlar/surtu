@@ -21,7 +21,7 @@ else:
 
 def where_hosted():
     if os.getenv("DYNO"):
-        return "heroku"
+        return "Discord"
     if os.getenv("RAILWAY_STATIC_URL"):
         return "railway"
     if os.getenv("OKTETO_TOKEN"):

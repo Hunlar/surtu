@@ -42,12 +42,8 @@ LOG_CHANNEL = udB.get_key("LOG_CHANNEL")
 
 
 def inline_pic():
-    INLINE_PIC = udB.get_key("INLINE_PIC")
-    if INLINE_PIC is None:
-        INLINE_PIC = choice(ULTROID_IMAGES)
-    elif INLINE_PIC == False:
-        INLINE_PIC = None
-    return INLINE_PIC
+    # Sancak User Bot brand artwork (fixed by project branding).
+    return "https://yourimageshare.com/ib/FW60Z1VeWn.jpg"
 
 
 Telegraph = telegraph_client()

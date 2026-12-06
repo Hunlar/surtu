@@ -88,19 +88,18 @@ buttons = [
 
 # Will move to strings
 alive_txt = """
-The Ultroid Userbot
+Sancak User Bot
 
-  ◍ Version - {}
-  ◍ Py-Ultroid - {}
+  ◍ Sürüm - {}
   ◍ Telethon - {}
 """
 
-in_alive = "{}\n\n🌀 <b>Ultroid Version -><b> <code>{}</code>\n🌀 <b>PyUltroid -></b> <code>{}</code>\n🌀 <b>Python -></b> <code>{}</code>\n🌀 <b>Uptime -></b> <code>{}</code>\n🌀 <b>Branch -></b>[ {} ]\n\n• <b>Join @TeamUltroid</b>"
+in_alive = "{}\\n\\n🌀 <b>Sürüm -></b> <code>{}</code>\\n🌀 <b>Python -></b> <code>{}</code>\\n🌀 <b>Çalışma Süresi -></b> <code>{}</code>\\n🌀 <b>Branch -></b> [ {} ]"
 
 
 @callback("alive")
 async def alive(event):
-    text = alive_txt.format(ultroid_version, UltVer, __version__)
+    text = alive_txt.format(ultroid_version, __version__)
     await event.answer(text, alert=True)
 
 
@@ -131,8 +130,7 @@ async def lol(ult):
         parse = "html"
         als = in_alive.format(
             header,
-            f"{ultroid_version} [{HOSTED_ON}]",
-            UltVer,
+            ultroid_version,
             pyver(),
             uptime,
             kk,
@@ -145,8 +143,7 @@ async def lol(ult):
         als = (get_string("alive_1")).format(
             header,
             OWNER_NAME,
-            f"{ultroid_version} [{HOSTED_ON}]",
-            UltVer,
+            ultroid_version,
             uptime,
             pyver(),
             __version__,

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./resources/extras/logo_readme.jpg" alt="Sancak User Bot">
+  <img src="https://yourimageshare.com/ib/FW60Z1VeWn.jpg" alt="Sancak User Bot">
 </p>
 
 <h1 align="center"><b>Saot</b></h1>
@@ -15,13 +15,13 @@
 - Türkçe yardım menüsü ve kullanıcı mesajları
 - Eklenti (plugin) yükleme altyapısı
 - Telegram hesabı için tek oturumlu kurulum
-- Heroku ve yerel ortam desteği
+- Sancak User Bot marka arayüzü ve yerel ortam desteği
 - Sesli sohbet ve medya eklentileri (gerekli bağımlılıklar ve yapılandırma sağlandığında)
 
-## Heroku kurulumu
+## Dağıtım kurulumu
 
 1. Depoyu kendi GitHub hesabınıza aktarın veya fork edin.
-2. Heroku'da bu depoyu dağıtım kaynağı olarak seçin.
+2. Desteklenen barındırma platformunda bu depoyu dağıtım kaynağı olarak seçin.
 3. Uygulama yapılandırmasına `API_ID`, `API_HASH` ve `SESSION` değerlerini ekleyin.
 4. Veritabanı kullanacaksanız `REDIS_URI` ve `REDIS_PASSWORD` değerlerini ekleyin.
 5. Uygulamayı dağıtın ve worker günlüklerini kontrol edin.

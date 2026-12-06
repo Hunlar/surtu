@@ -14,7 +14,7 @@ run_as_module = __package__ in sys.argv or sys.argv[0] == "-m"
 
 
 class ULTConfig:
-    lang = "en"
+    lang = "tr"
     thumb = "resources/extras/ultroid.jpg"
 
 
@@ -104,7 +104,7 @@ if run_as_module:
     DUAL_HNDLR = udB.get_key("DUAL_HNDLR") or "/"
     SUDO_HNDLR = udB.get_key("SUDO_HNDLR") or HNDLR
 else:
-    print("pyUltroid 2022 © TeamUltroid")
+    print("Sancak User Bot | Kızıl Sancak Hack Team Lisanslı Ürünüdür.")
 
     from logging import getLogger
 

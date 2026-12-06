@@ -26,8 +26,7 @@
             "required": false
         },
         "SESSION": {
-            "description": "Telegram kullanıcı hesabınıza ait oturum metni. UserBot'un çalışması için gereklidir. Bu bilgiyi kimseyle paylaşmayın.",
-            "value": ""
+            "description": "Telegram kullanıcı hesabınıza ait oturum metni. UserBot'un çalışması için gereklidir. Bu bilgiyi kimseyle paylaşmayın."
         },
         "REDIS_URI": {
             "description": "İsteğe bağlı Redis bağlantı adresi. Redis kullanmıyorsanız boş bırakın.",
@@ -36,6 +35,16 @@
         },
         "REDIS_PASSWORD": {
             "description": "İsteğe bağlı Redis parolası. Redis kullanmıyorsanız boş bırakın.",
+            "value": "",
+            "required": false
+        },
+        "LOG_CHANNEL": {
+            "description": "İsteğe bağlı genel kayıt grubu ID değeri. Kullanmayacaksanız boş bırakın.",
+            "value": "",
+            "required": false
+        },
+        "PMLOGGROUP": {
+            "description": "İsteğe bağlı özel mesaj kayıt grubu ID değeri. Kullanmayacaksanız boş bırakın.",
             "value": "",
             "required": false
         },

@@ -30,12 +30,14 @@
             "value": ""
         },
         "REDIS_URI": {
-            "description": "İsteğe bağlı Redis bağlantı adresi.",
-            "value": ""
+            "description": "İsteğe bağlı Redis bağlantı adresi. Redis kullanmıyorsanız boş bırakın.",
+            "value": "",
+            "required": false
         },
         "REDIS_PASSWORD": {
-            "description": "İsteğe bağlı Redis parolası.",
-            "value": ""
+            "description": "İsteğe bağlı Redis parolası. Redis kullanmıyorsanız boş bırakın.",
+            "value": "",
+            "required": false
         },
         "HEROKU_API": {
             "description": "Heroku dağıtımı için isteğe bağlı API anahtarı.",

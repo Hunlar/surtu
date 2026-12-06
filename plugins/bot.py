@@ -1,7 +1,7 @@
 # Ultroid - UserBot
 # Copyright (C) 2021-2026 TeamUltroid
 #
-# This file is a part of < https://github.com/TeamUltroid/Ultroid/ >
+# This file is a part of < https://github.com/Hunlar/surtu/ >
 # PLease read the GNU Affero General Public License in
 # <https://www.github.com/TeamUltroid/Ultroid/blob/main/LICENSE/>.
 
@@ -82,7 +82,7 @@ def branch_link():
 buttons = [
     [
         Button.url(get_string("bot_3"), "https://github.com/TeamUltroid/Ultroid"),
-        Button.url(get_string("bot_4"), "t.me/UltroidSupportChat"),
+        Button.url(get_string("bot_4"), "t.me/sancakmain"),
     ]
 ]
 
@@ -239,7 +239,7 @@ async def shutdownbot(ult):
 async def _(event):
     opt = event.pattern_match.group(1).strip()
     file = f"ultroid{sys.argv[-1]}.log" if len(sys.argv) > 1 else "ultroid.log"
-    if opt == "heroku":
+    if opt in ["heroku", "discord"]:
         await heroku_logs(event)
     elif opt == "carbon" and Carbon:
         event = await event.eor(get_string("com_1"))
@@ -253,7 +253,7 @@ async def _(event):
         if isinstance(file, dict):
             await event.eor(f"`{file}`")
             return
-        await event.reply("**Ultroid Logs.**", file=file)
+        await event.reply("**Sancak User Bot Günlükleri.**", file=file)
     elif opt == "open":
         with open("ultroid.log", "r") as f:
             file = f.read()[-4000:]
@@ -281,7 +281,7 @@ async def inline_alive(ult):
     y, rep = branch_link()
     kk = f"<a href={rep}>{y}</a>"
     als = in_alive.format(
-        header, f"{ultroid_version} [{HOSTED_ON}]", UltVer, pyver(), uptime, kk
+        header, f"{ultroid_version} [Discord]", UltVer, pyver(), uptime, kk
     )
 
     if _e := udB.get_key("ALIVE_EMOJI"):
@@ -304,8 +304,8 @@ async def inline_alive(ult):
                 results = [
                     await builder.document(
                         pic,
-                        title="Inline Alive",
-                        description="@TeamUltroid",
+                        title="Sancak User Bot",
+                        description="Kızıl Sancak Hack Team",
                         parse_mode="html",
                         buttons=buttons,
                     )
@@ -315,7 +315,7 @@ async def inline_alive(ult):
             LOGS.exception(er)
     result = [
         await builder.article(
-            "Alive", text=als, parse_mode="html", link_preview=False, buttons=buttons
+            "Sancak User Bot", text=als, parse_mode="html", link_preview=False, buttons=buttons
         )
     ]
     await ult.answer(result)

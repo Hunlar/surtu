@@ -7,12 +7,10 @@
 
 
 echo "
-            ┏┳┓╋┏┓╋╋╋╋┏┓┏┓
-            ┃┃┣┓┃┗┳┳┳━╋╋┛┃
-            ┃┃┃┗┫┏┫┏┫╋┃┃╋┃
-            ┗━┻━┻━┻┛┗━┻┻━┛
+          S A N C A K   U S E R   B O T
 
-      Visit @TheUltroid for updates!!
+       Kızıl Sancak Hack Team Lisanslı Ürünüdür.
+                 Türkçe UserBot
 
 "
 if [ -f .env ] ; then  set -o allexport; source .env; set +o allexport ; fi
